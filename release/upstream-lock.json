@@ -1,7 +1,7 @@
 {
   "almalinux_10": {
     "package": "libvirt",
-    "version": "12.5.0-4.el10_3.alma.1"
+    "version": "12.5.0-4.1.el10_3.alma.1"
   },
   "almalinux_9": {
     "package": "libvirt",

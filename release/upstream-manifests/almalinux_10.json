@@ -3,11 +3,11 @@
   "generated_checks": [
     {
       "path": "build/libvirt.spec",
-      "sha256": "63f12db60fefcc5c791a288a94a4d7da929813698f2f281f8b3bbdbae969f182",
-      "size": 129772
+      "sha256": "143d8870a0ef3350d8825e4421717f11805e42bde384bcfda40ee3e6f0a6c477",
+      "size": 130159
     }
   ],
-  "local_version": "12.5.0-4.el10_3.alma.1.truenas1",
+  "local_version": "12.5.0-4.1.el10_3.alma.1.truenas1",
   "package": "libvirt",
   "patches": [
     {
@@ -19,13 +19,13 @@
   "schema_version": 1,
   "source_files": [
     {
-      "path": "sources/al10/libvirt-12.5.0-4.el10_3.alma.1.src.rpm",
-      "sha256": "511a4f65440afdee03008412e119d4a36eeb8dd1f656654db7dbf8f72a667573",
-      "size": 10909409
+      "path": "sources/al10/libvirt-12.5.0-4.1.el10_3.alma.1.src.rpm",
+      "sha256": "497c543ef3d2a490a2a22b31ee7a5a63fa23e4509a9e6befc24c9f5d9c3271ca",
+      "size": 10912388
     }
   ],
-  "source_metadata": "configured-mirror:almalinux/10/AppStream/x86_64_v2/os/repodata/ce2a551c279787bda6be251f1cebe729fbb6e264a5cf39aa689d797cdd1e47c8-primary.xml.gz",
+  "source_metadata": "configured-mirror:almalinux/10/AppStream/x86_64_v2/os/repodata/7f8e3a30ea746e161a98a4688376034af873ec316f8767cb4dc5a5322aa80783-primary.xml.gz",
   "suite": "10",
   "support_tier": "standard",
-  "upstream_version": "12.5.0-4.el10_3.alma.1"
+  "upstream_version": "12.5.0-4.1.el10_3.alma.1"
 }

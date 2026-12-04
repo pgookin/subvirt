@@ -3,11 +3,11 @@
   "generated_checks": [
     {
       "path": "build/libvirt-u24-10.0.0/debian/changelog",
-      "sha256": "6e40e8a0ff4da9da8ee8b97ece3b02b40e3823cbced08809ce2fc01d9748e61c",
-      "size": 587609
+      "sha256": "16604c81503f765d69a02e90a81a57c5f1afc604009e98c767fdac2cfd452352",
+      "size": 587883
     }
   ],
-  "local_version": "10.0.0-2ubuntu8.19+truenas1",
+  "local_version": "10.0.0-2ubuntu8.20+truenas1",
   "package": "libvirt0",
   "patches": [
     {
@@ -19,28 +19,23 @@
   "schema_version": 1,
   "source_files": [
     {
-      "path": "sources/u24/libvirt_10.0.0-2ubuntu8.19.debian.tar.xz",
-      "sha256": "99450ba43612f5a13f96a7c74d0bc5b5509af5e84c2ae64a7db1eb86bc852f50",
-      "size": 203760
+      "path": "sources/u24/libvirt_10.0.0-2ubuntu8.20.debian.tar.xz",
+      "sha256": "2f7e8f17a2bf5816622a429aebc20be484ea076f18991a39df2a7471253c959f",
+      "size": 204096
     },
     {
-      "path": "sources/u24/libvirt_10.0.0-2ubuntu8.19.dsc",
-      "sha256": "4c9822e487b96863ebcf7be0472051a76384665db722df061fa75055af1bae13",
-      "size": 6230
+      "path": "sources/u24/libvirt_10.0.0-2ubuntu8.20.dsc",
+      "sha256": "2faa55a7a0bce9e06f021b615195ebe9db29660fb4820a6f8891e95e8c036d05",
+      "size": 5413
     },
     {
       "path": "sources/u24/libvirt_10.0.0.orig.tar.xz",
       "sha256": "8ba2e72ec8bdd2418554a1474c42c35704c30174b7611eaf9a16544b71bcf00a",
       "size": 9395076
-    },
-    {
-      "path": "sources/u24/libvirt_10.0.0.orig.tar.xz.asc",
-      "sha256": "4cdedadd6c9827d1efc7697c3ac2c2a992f161931acf107df98204e18d01bf8f",
-      "size": 833
     }
   ],
   "source_metadata": "configured-mirror:ubuntu/dists/noble-updates/main/binary-amd64/Packages.xz",
   "suite": "noble",
   "support_tier": "standard",
-  "upstream_version": "10.0.0-2ubuntu8.19"
+  "upstream_version": "10.0.0-2ubuntu8.20"
 }

@@ -21,7 +21,7 @@
   },
   "ubuntu_24_04": {
     "package": "libvirt0",
-    "version": "10.0.0-2ubuntu8.19"
+    "version": "10.0.0-2ubuntu8.20"
   },
   "ubuntu_26_04": {
     "package": "libvirt0",
